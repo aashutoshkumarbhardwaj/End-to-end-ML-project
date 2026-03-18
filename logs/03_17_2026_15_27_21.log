@@ -1,0 +1,5 @@
+[2026-03-17 15:27:22,019] utils.py:161 INFO - NumExpr defaulting to 8 threads.
+[2026-03-17 15:27:23,008] data_ingestion.py:21 INFO - Entered the data ingestion method or component
+[2026-03-17 15:27:23,016] data_ingestion.py:24 INFO - Read the dataset as dataframe
+[2026-03-17 15:27:23,019] data_ingestion.py:29 INFO - Train test split initiated
+[2026-03-17 15:27:23,023] data_ingestion.py:36 INFO - Ingestion of the data is completed

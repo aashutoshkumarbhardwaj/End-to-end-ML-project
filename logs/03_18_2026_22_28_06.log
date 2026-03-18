@@ -1,0 +1,15 @@
+[2026-03-18 22:28:07,097] utils.py:161 INFO - NumExpr defaulting to 8 threads.
+[2026-03-18 22:28:08,624] data_ingestion.py:30 INFO - Entered the data ingestion method or component
+[2026-03-18 22:28:08,635] data_ingestion.py:33 INFO - Read the dataset as dataframe
+[2026-03-18 22:28:08,637] data_ingestion.py:38 INFO - Train test split initiated
+[2026-03-18 22:28:08,642] data_ingestion.py:45 INFO - Ingestion of the data is completed
+[2026-03-18 22:28:08,643] data_transformation.py:70 INFO - Read train and test data completed
+[2026-03-18 22:28:08,643] data_transformation.py:72 INFO - Obtaining preprocessing object
+[2026-03-18 22:28:08,643] data_transformation.py:46 INFO - Categorical columns: ['gender', 'race/ethnicity', 'parental level of education', 'lunch', 'test preparation course']
+[2026-03-18 22:28:08,643] data_transformation.py:47 INFO - Numerical columns: ['writing score', 'reading score']
+[2026-03-18 22:28:08,644] data_transformation.py:86 INFO - Target column: math score
+[2026-03-18 22:28:08,644] data_transformation.py:87 INFO - Numerical columns: ['writing score', 'reading score']
+[2026-03-18 22:28:08,644] data_transformation.py:88 INFO - Categorical columns: ['gender', 'race/ethnicity', 'parental level of education', 'lunch', 'test preparation course']
+[2026-03-18 22:28:08,650] data_transformation.py:97 INFO - Saved preprocessing object
+[2026-03-18 22:28:08,651] model_trainer.py:32 INFO - Split training and test input data
+[2026-03-18 22:28:35,047] model_trainer.py:104 INFO - Best found model on both training and testing dataset is Linear Regression

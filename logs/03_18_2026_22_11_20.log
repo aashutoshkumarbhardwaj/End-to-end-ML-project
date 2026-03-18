@@ -1,0 +1,11 @@
+[2026-03-18 22:11:21,090] utils.py:161 INFO - NumExpr defaulting to 8 threads.
+[2026-03-18 22:11:24,977] data_ingestion.py:30 INFO - Entered the data ingestion method or component
+[2026-03-18 22:11:24,988] data_ingestion.py:33 INFO - Read the dataset as dataframe
+[2026-03-18 22:11:24,990] data_ingestion.py:38 INFO - Train test split initiated
+[2026-03-18 22:11:24,994] data_ingestion.py:45 INFO - Ingestion of the data is completed
+[2026-03-18 22:11:24,995] data_transformation.py:70 INFO - Read train and test data completed
+[2026-03-18 22:11:24,995] data_transformation.py:72 INFO - Obtaining preprocessing object
+[2026-03-18 22:11:24,995] data_transformation.py:46 INFO - Categorical columns: ['gender', 'race/ethnicity', 'parental level of education', 'lunch', 'test preparation course']
+[2026-03-18 22:11:24,996] data_transformation.py:47 INFO - Numerical columns: ['writing_score', 'reading_score']
+[2026-03-18 22:11:24,996] data_transformation.py:106 ERROR - Error occurred during data transformation
+[2026-03-18 22:11:24,996] exception.py:13 ERROR - Error occurred in script: /Users/aashutoshkumarbhardwaj/myporject/mlproject/src/components/data_transformation.py at line number: 80 error message: "['math_score'] not found in axis"
